@@ -1,0 +1,30 @@
+{
+  "name": "specimen-identification-diff",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Compare two specimen identification records field by field.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mush-dot-com/specimen-identification-diff.git"
+  },
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "*.d.ts",
+    "examples/basic.mjs",
+    "README.ja.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
